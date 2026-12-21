@@ -1,0 +1,17 @@
+{
+ "name": "ua_shot",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, target accuracy above the source-only model",
+ "metric": "target test accuracy",
+ "value": 0.8462,
+ "chance": 0.0245,
+ "first10_loss": -0.52076,
+ "last10_loss": -2.84814,
+ "gpu_h": 0.018,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 08:28",
+ "notes": "source 26716 labelled crops, target 26716 unlabelled corrupted crops, test 6699; source 3000 steps (label smoothing 0.1), adaptation 1500 steps; seed 777"
+}
